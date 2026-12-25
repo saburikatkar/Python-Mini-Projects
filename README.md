@@ -12,5 +12,6 @@ This repository contains small Python projects created as part of my learning jo
 ## Projects
 - Rolling of dice
 - Guess the number
+- rock,paper,scissor 
 
 More projects will be added as I continue learning Python.
